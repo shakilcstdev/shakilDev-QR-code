@@ -1,0 +1,23 @@
+body{
+    text-align: center;
+    padding: 30px;
+}
+#url{
+    padding: 10px 40px;
+}
+.btn{
+    padding: 13px 17px;
+    border: none;
+    background-color: blue;
+    color: white;
+    border-radius: 3px;
+
+}
+
+#QR-code{
+    width: 200px;
+    margin: auto;
+    padding: 20px;
+    
+
+}
